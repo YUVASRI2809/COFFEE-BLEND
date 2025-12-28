@@ -1,0 +1,950 @@
+@import url('https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Tangerine:wght@400;700&display=swap');
+
+.tangerine-regular {
+    font-family: "Tangerine", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+.image {
+    background-image: url(https://www.tastingtable.com/img/gallery/26-coffee-hacks-you-need-to-know-for-a-better-cup/l-intro-1690195847.jpg);
+    height:100vh;
+    width:100%;
+}
+body{
+    font-family:"poppins",arial,sans-serif;
+    line-height:1.8;
+    width:100%;
+}
+.header {
+    width: 100%;
+    z-index: 1;
+    position:fixed;
+    top:0;
+    left: 0;
+    background: black;
+    color:white;
+}
+.navlist{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height:90px;
+}
+.head {
+    font-size: 20px;
+    font-weight: 100;
+    font-style: initial;
+    color: white;
+    opacity:0.5;
+    margin-left:200px;
+}
+.navlist .head span{
+    letter-spacing: 10px;
+    font-size:15px;
+}
+.header ul {
+    display: flex;
+    gap: 15px;
+    font-size: 15px;
+    list-style: none;
+    margin-right:200px;
+    opacity:0.5;
+    padding-left:20px;
+}
+.header ul li {
+ padding: 8px;
+}
+.header ul li:hover {
+    color: rgb(215, 164, 105);
+}
+.navlist ul i{
+    font-size: 30px;
+    color:white;
+}
+.navlist ul i:hover{
+    color:rgb(215, 164, 105);
+}
+.welcome1 .welcome {
+    text-align: center;
+    font-size: 40px;
+    color: rgb(215, 164, 105);
+    font-family:"great vibes",arial,sans-serif;
+    font-weight: 400;
+    padding-top:200px;
+}
+.head3 {
+    text-align: center;
+    color:white;
+    font-family: Arial, sans-serif, monospace;
+    width:100%;
+    font-size:40px;
+    opacity:0.7;
+}
+.paradiv{
+    text-align:center;
+    height: 20px;
+    color:white;
+    opacity:0.5;
+}
+.para {
+    text-align: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-left:0px;
+    margin-right:0px;
+    width: 100%;
+    height: 200px;
+}
+.button {
+    width: 300px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    font-family:"poppins", sans-serif;
+    font-size: 40px;
+    padding-left:600px;
+    margin-top:-100px;
+}
+.button .first {
+    background-color: #94734b;
+    border: 2px solid #94734b;
+    color: black;
+    font-size: 15px;
+    font-weight: 500;
+    transition:0.3s;
+    padding:10px 10px;
+    transform: scale(1.05);
+}
+.button .first:hover{
+    background-color: transparent;
+    cursor: pointer;
+    border: 2px solid #94734b;
+    color: #94734b;
+    font-size: 15px;
+    font-weight: 500;
+}
+.button .second {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    transform: scale(1.05);
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+    padding:10px 10px;
+}
+.button .second:hover {
+    background-color: #94734b;
+    border: 2px solid #94734b;
+    border: none;
+    color: black;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.section-1{
+    height:150px;
+    width:100%;
+    background-color: black;
+}
+.contact-section{
+    display:flex;
+    padding-left:80px;
+    padding-right:80px;
+    margin-top:10px;
+    gap:20px;
+}
+.details{
+    width:100%;
+    color:white;
+    display:flex;
+    height:150px;
+}
+.detail{
+    display:flex;
+    width:30%;
+    gap:20px;
+}
+.detail .symbol{
+    margin-left:-25px;
+}
+.details .reservation{
+    margin-top:-200px;
+    background-color: rgb(187, 142, 90);
+    color:white;
+}
+.details .reservation .book{
+    background-color: white;
+    margin-top:-20px;
+}
+.details .reservation .book:hover{
+    background-color: black;
+    color:white;
+}
+.details .reservation {
+    width: 480px;
+    color: white;
+    padding: 50px;
+}
+
+.details .reservation h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    font-family:great vibes,arial,sans-serif;
+}
+
+.details form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.details .row {
+    display: flex;
+    gap: 20px;
+}
+
+.details input, textarea {
+    flex: 1;
+    background: none;
+    border: none;
+    border-bottom: 1px solid #555;
+    padding: 8px 0;
+    color: white;
+    font-size: 15px;
+}
+
+.details textarea {
+    height: 80px;
+    resize: none;
+}
+
+.details .reservation button {
+    width: 150px;
+    padding: 12px;
+    border: 1px solid #c59a5a;
+    background: #c59a5a;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+}
+.details .reservation button:hover{
+    border:1px solid #c59a5a;
+    background-color: transparent;
+    color:#c59a5a;
+    transition:0.4s;
+}
+
+.parallax{
+  background-image: url("download\ \(19\).jpeg");
+  height:100%;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.container{
+    display:flex;
+    align-items: center;
+    width:100%;
+    height:650px;
+}
+.picture {
+    height:650px; 
+    width:50%;
+    box-shadow: rgb(1, 1, 1);
+}
+.picture img{
+    height: 650px;
+    width:750px;
+    object-fit: cover;
+}
+.content{
+    width:50%;
+    align-items:center;
+    background-color: rgb(5, 5, 5,0.5);
+    font-weight:500px;
+    margin-left:-100px;
+    margin-right:200px; 
+    z-index:2;
+    padding:60px;
+}
+.welcome2{
+    text-align: center;
+    font-size: 70px;
+    color: rgb(215, 164, 105);
+    font-family:"great vibes",cursive;
+    font-weight: 400;
+    margin-bottom:0px;
+}
+.content h4{
+    text-align:left;
+}
+.content .ourstory{
+    margin-top:-70px;
+    font-family:"josefin sans",arial,sans-serif;
+}
+.content .welcome-abt{
+    color:white;
+    font-family:"poppins",arial,"sans-serif";
+    justify-content:center;
+    font-size:15px;
+
+}
+.content .ourstory{
+    color:white;
+    font-size:40px;
+    font-family:monospace;
+}
+.offers{
+    width:100%;
+    height:500px;
+    background-color:#c29865;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    text-align:center;
+    justify-content:space-evenly;
+    font-family:"poppins";
+}
+.offer{
+    width:20%;
+}
+.offer i{
+    align-items:center;
+    justify-content:center;
+    font-size:60px;
+    margin-bottom:40px;
+    width:80px;
+    height:80px;
+    text-align: center;
+    border:solid 1px;
+    font-style:italic;
+}
+.offer h5{
+    font-size:20px;
+    text-align:center;
+    font-family:"josefin sans",arial,sans-serif;
+    margin-bottom:40px;
+    margin-top:20px;
+    font-weight:100;
+    
+}
+.offer p{
+    font-family:"poppins",arial,sans-serif;
+    font-size:15px;
+}
+.menu{
+    display:flex;
+    height:100vh;
+    width:100%;
+    gap:50px;
+}
+.discover{
+    margin-top:200px;
+    justify-content: right;
+}
+.discover .welcome{
+    text-align:right;
+    font-size:50px;
+    margin-left:-180px;
+    margin-bottom:-40px;
+    font-family:"great vibes",cursive;
+    color:rgb(187, 142, 90);  
+    font-weight:100; 
+}
+.discover .ourmenu{
+    color:white;
+    text-align:right;
+    font-size:30px;
+    margin-left:-180px;
+    font-family:"josefin",arial,sans-serif;
+}
+.discover .paragraph{
+    color:white;
+    text-align:right;
+    justify-content: right;
+    width:500px;
+    margin-left:200px;
+    font-family:"poppins",arial,sans-serif;
+}
+.discover .view{
+    margin-top:20px;
+    width:150px;
+    text-align:center;
+    margin-left:550px;
+    height:50px;
+    background-color: transparent;
+    border:solid 1px rgb(215, 164, 105);
+    color:rgb(215, 164, 105);
+    font-family:"poppins",arial,sans-serif;
+    transition:0.3s;
+}
+.discover .view:hover{
+    background-color: rgb(215, 164, 105);
+    border-color: rgb(215, 164, 105);
+    color:white;
+}
+
+.coffees{
+    display:flex;
+    margin-top:70px;
+    margin-bottom:50px;
+    align-items:left;
+    justify-content: space-around;
+    gap:-20px;
+}
+.coffees img{
+    height:200px;
+    width:200px;
+}
+.img1{
+    padding-top:-10px;
+}
+.img3{
+    padding-top:10px;
+}
+.img2{
+    padding-top:-10px;
+}
+/* icons section */
+
+.parallax-1{
+  background-image: url("Screenshot\ 2025-11-13\ 120058.png");
+  height:100%;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.icons{
+    height:400px;
+    width:100%;
+    align-items:center;
+    background-repeat: no-repeat;
+    justify-content: center;
+}
+.icon{
+    justify-content:center;
+    align-items:center;
+    display:flex;
+    z-index:2;
+    font-family:"poppins",arial,sans-serif;
+    
+}
+.icon1{
+    align-items:center;
+    justify-content: center;
+    width:250px;
+    margin-top:100px;
+}
+.icon i{
+    font-size:60px;
+    border:solid 3px;
+    padding-bottom:10px;
+    padding-top:10px;
+    margin-left:50px;
+    color:rgb(215, 164, 105);
+}
+.icon i:hover{
+    transform:rotate(45deg);
+    transition:0.2s;
+    color:white;
+    background-color: rgb(215, 164, 105);
+    border-color: rgb(215, 164, 105);
+}
+
+.icon h4{
+    font-size:30px;
+    text-align:center;
+    margin-top:20px;
+    margin-left:-70px;
+    margin-bottom:20px;
+    color:rgb(215, 164, 105);
+    font-family:"poppins",arial,sans-serif;
+    font-weight:100;
+}
+.icon p{
+    font-family:"poppins",arial,sans-serif;
+    font-size:18px;
+    text-align:center;
+    margin-left:-70px;
+    font-weight:50;
+    color:white;
+}
+.coffeecappuccino{
+    height:100vh;
+    width:100%;
+}
+.coffee{
+    margin-top:100px;
+}
+.coffee .ourmenu{
+    color:white;
+    text-align:center;
+    font-size:40px;
+    font-family:"josefin",arial,sans-serif;
+    line-height:3.2;
+    letter-spacing: 2px;
+}
+.cappuccino{
+    display:flex;
+    justify-content: center;
+    text-align:center;
+    margin-left:200px;
+    margin-right:200px;
+    margin-top:-100px;
+}
+.coffee .welcome{
+    font-family:"great vibes",cursive;
+    font-size:50px;
+    margin-bottom:-80px;
+    color:rgb(187, 142, 90);
+    text-align:center;
+}
+.coffee .para{
+    text-align:center;
+    justify-content:center;
+    color: white;
+    font-size: 16px;
+    height: 200px; 
+    font-family:"poppins",arial,sans-serif; 
+    opacity:0.5; 
+}
+.card img{
+    height:250px;
+    width:250px;
+    gap:50px;
+}
+.cappuccino button{
+    margin-top:20px;
+    width:100px;
+    text-align:center;
+    height:36px;
+    background-color: transparent;
+    border:solid 1px rgb(215, 164, 105);
+    color:rgb(215, 164, 105);
+    font-family:"poppins",arial,sans-serif;
+    transition:0.3s;
+}
+.cappuccino h4{
+    color:white;
+    font-size:18px;
+    font-family:"jesoffin",arial,sans-serif;
+    font-weight:100;
+    margin-top:20px;
+}
+.cappuccino p{
+    color:white;
+    font-family:"poppins",arial,sans-serif;
+    opacity:0.5;
+}
+.cappuccino button:hover{
+    background-color: rgb(215, 164, 105);
+    border-color: rgb(215, 164, 105);
+    color:white;
+}
+.cappuccino h2{
+    color:white;
+    font-family:"poppins",arial,sans-serif;
+    font-size:18px;
+}
+.photos{
+    height:300px;
+    width:100%;
+    display:flex;
+    margin-top:200px;
+}
+.photo{
+    width:25%;
+    height:300px;
+}
+.meal{
+    align-items:center;
+    height:100vh;
+    width:100%;
+    margin-top:100px;
+    text-align:center;
+}
+.meals .welcome{
+    font-family:"great vibes",cursive;
+    font-size:50px;
+    margin-bottom:-80px;
+    color:rgb(215, 164, 105);
+}
+.meals .ourmenu{
+    color:white;
+    text-align:center;
+    font-size:40px;
+    font-family:"josefin",arial,sans-serif;
+    line-height:3.2;
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+.meal .para{
+    text-align:center;
+    justify-content:center;
+    color: white;
+    font-size: 16px;
+    width:40%;
+    height:200px; 
+    font-family:"poppins",arial,sans-serif; 
+    opacity:0.5;
+    margin-left:450px;
+    margin-top:-20px;
+}
+.buttons{
+    display:flex;
+    justify-content: center;
+    gap:20px;
+    margin-top:-400px;
+}
+.buttons button{
+    height:50px;
+    width:120px;
+    font-size:20px;
+    background-color: rgb(187, 142, 90);
+    border:none;
+    font-family:"joseffin",arial,sans-serif;
+    padding:5px 5px;
+}
+.buttons .inactive{
+    background-color: transparent;
+    border-bottom: solid 1px rgb(187, 142, 90);
+    color:rgb(187, 142, 90);
+}
+.buttons .inactive:hover{
+    background-color: rgb(187, 142, 90);
+    color:black;
+}
+.melas{
+    height:100vh;
+    width:100%;
+    justify-content:center;
+
+}
+.meals .items{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    text-align:center;
+    margin-left:200px;
+    margin-right:200px;
+}
+
+.meals .item{
+    margin-top:50px;
+    height:350px;
+    width:350px;
+    gap:50px;
+}
+.meals .items .item{
+    width: 30%;
+}
+.item img{
+    width: 250px;
+}
+.item h4{
+    color:white;
+    font-size:18px;
+    font-family:"jesoffin",arial,sans-serif;
+    font-weight:200;
+    margin-top:20px;
+}
+.item p{
+    color:white;
+    font-family:"poppins",arial,sans-serif;
+    opacity:0.5;
+}
+.item button{
+    margin-top:20px;
+    width:100px;
+    text-align:center;
+    height:36px;
+    background-color: transparent;
+    border:solid 1px rgb(215, 164, 105);
+    color:rgb(215, 164, 105);
+    font-family:"poppins",arial,sans-serif;
+    transition:0.3s;
+}
+.item button:hover{
+    background-color: rgb(215, 164, 105);
+    border-color: rgb(215, 164, 105);
+    color:white;
+}
+/* testimony section */
+.parallax-2{
+  background-image: url("https://thumbs.dreamstime.com/b/roasted-coffee-beans-macro-shot-closeup-picture-perfect-dark-texture-seeds-close-up-dry-spread-out-282643856.jpg");
+  height:650px;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.testimony-section{
+    height:650px;
+    width: 100%;
+    align-items:center;
+    text-align: center;
+    margin-top:200px;
+}
+.testimony{
+   align-items:flex-end;
+}
+.testimony .welcome{
+    font-family:"great vibes",cursive;
+    font-size:50px;
+    margin-bottom:-80px;
+    color:rgb(215, 164, 105);
+} 
+.testimony .ourmenu{
+    color:white;
+    text-align:center;
+    font-size:40px;
+    font-family:"josefin",arial,sans-serif;
+    line-height:3.2;
+    letter-spacing:2px;
+}
+.testimony .para{
+    text-align:center;
+    justify-content:center;
+    color: white;
+    font-size: 16px;
+    width:40%; 
+    font-family:"poppins",arial,sans-serif; 
+    opacity:0.5;
+    margin-left:450px;
+    margin-bottom:-100px;
+}
+.division{
+    display:flex;
+    align-items:flex-end;
+    justify-items:center;
+    font-family:"poppins",arial,sans-serif;
+}
+.division div{
+    width:20%;
+    justify-content: center;
+    align-items: center;
+    padding:30px 25px;
+    box-shadow: rgb(1, 1, 1);
+    object-fit: cover;
+
+}
+.division img{
+    width:50px;
+    border-radius:50%;
+}
+.division .division-flex{
+    display:flex;
+    align-items:flex-end;
+    font-family:"poppins",arial,sans-serif;
+}
+.division .div1{
+    background-color: rgb(215, 164, 105);
+    height:250px;
+    border: solid black 0.5;
+}
+.division .div2{
+    background-color: rgb(187, 142, 90);
+    height:350px;
+    border: solid black 0.5;
+}
+.division .div3{
+    background-color: rgb(215, 164, 105);
+    height:300px;
+    border: solid black 0.5;
+}
+.division .div4{
+    background-color: rgb(187, 142, 90);
+    height:250px;
+    border: solid black 0.5;
+}
+.division .div5{
+    background-color: rgb(215, 164, 105);
+    height:300px;
+    border: solid black 0.5;
+}
+.div4 .division-flex{
+    height:90px;
+}
+.div1 .division-flex{
+    height:10px;
+}
+.blogs{
+    height:100vh;
+    width:100%;
+    justify-content: center;
+    align-items: center;
+    margin-top:100px;
+}
+.blogs .ourmenu{
+    color:white;
+    text-align:center;
+    font-size:50px;
+    font-family:"josefin",arial,sans-serif;
+}
+.blogs .para{
+    text-align:center;
+    justify-content:center;
+    color: white;
+    font-size: 16px;
+    height: 200px; 
+    font-family:"poppins",arial,sans-serif; 
+    opacity:0.5;  
+}
+.pizzas{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-left:50px;
+}
+.pizza img{
+    width:350px;
+    
+}
+.pizza{
+    width:30%;
+    text-align:center;
+    color:white;
+}
+.pizza p{
+    color:white;
+    font-family:"poppins",arial,sans-serif;
+    opacity:0.5;
+    text-align:center;
+    width:200px;
+    margin-left:100px;
+}
+.forms{
+    width:100%;
+    height:500px;
+    display:flex;
+    margin-top:200px;
+    gap:30px;
+    background-color:black;
+}
+.oops{
+    align-items:center;
+    justify-content: center;
+    text-align:center;
+    background-color: white;
+    height:400px;
+    width:750px;
+}
+.oops h3{
+    margin-top:100px;
+}
+.reservation {
+    width: 480px;
+    color: white;
+    padding: 50px;
+}
+
+.reservation h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    font-family:great vibes,arial,sans-serif;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+input, textarea {
+    flex: 1;
+    background: none;
+    border: none;
+    border-bottom: 1px solid #555;
+    padding: 8px 0;
+    color: white;
+    font-size: 15px;
+}
+
+ textarea {
+    height: 80px;
+    resize: none;
+}
+
+.reservation button {
+    width: 150px;
+    padding: 12px;
+    border: 1px solid #c59a5a;
+    background: #c59a5a;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+}
+.reservation button:hover{
+    border:1px solid #c59a5a;
+    background-color: transparent;
+    color:#c59a5a;
+    transition:0.4s;
+}
+.footer-section{
+    color:white;
+    background-color: black;
+    display:flex;
+    width:100%;
+    height:400px;
+    justify-content: space-around;
+   
+}
+.about{
+    width:25%;
+    padding:0px 10px;
+
+}
+.about .icons{
+    align-items:center;
+    justify-content: center;
+    background-color:gray;
+    padding:10px;
+    height:50px;
+}
+.recent-blogs{
+
+    display:flex;
+    justify-content: space-around;
+    width:300px;
+    gap:40px;
+    
+}
+.recent-blogs h2{
+    margin-bottom:-200px;
+}
+.recent-blogs img{
+    width:100px;
+    height:100px;
+    
+}
+.recent-blogs p{
+    width:250px;
+    margin-bottom:50px;
+    margin-left:-30px;
+}
+.question{
+    display:flex;
+    gap:10px;
+}
+.question i{
+    height:30px;
+}
+.services p{
+    margin-top:10px;
+}
+.question p{
+    margin-bottom:5px;
+}
